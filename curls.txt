@@ -1,0 +1,96 @@
+curl --location 'genie:80/tessell-ops/request-access' \
+--header 'tenant-id: 395e772d-dce0-4d37-9008-1cdc5b4fdc99' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "computeResourceIds": [
+        "cea28075-ad39-4561-970e-a8b42569addc"
+    ],
+    "user": "uday.hegde@tessell.com",
+    "ticketId": "TS-28692"
+}'
+
+Response:
+{
+    "requestId": "7bd11b3e-9f0e-42c2-a325-00034c6c4fd9",
+    "genieType": "INTERNAL",
+    "status": "REQUESTED",
+    "entityId": "cea28075-ad39-4561-970e-a8b42569addc",
+    "tenantId": "395e772d-dce0-4d37-9008-1cdc5b4fdc99",
+    "metadata": {
+        "computeResourceMetadata": [
+            "cea28075-ad39-4561-970e-a8b42569addc"
+        ],
+        "requestedBy": "uday.hegde@tessell.com",
+        "ticketId": "TS-28692",
+        "initialisationMethod": "OPS_PORTAL",
+        "authenticationMethod": "CUSTOMER_APPROVAL",
+        "dateCreated": "2025-10-07T12:50:38.899774371Z",
+        "expiryInMinutes": 120,
+        "dateModified": "2025-10-07T12:50:38.899774431Z"
+    }
+}
+
+
+
+curl --location 'genie:80/tessell-ops/enable' \
+--header 'tenant-id: 395e772d-dce0-4d37-9008-1cdc5b4fdc99' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "requestId": "7bd11b3e-9f0e-42c2-a325-00034c6c4fd9",
+    "user": "uday.hegde@tessell.com",
+    "ticketId": "TS-28692"
+}'
+
+Response:
+{
+    "requestId": "7bd11b3e-9f0e-42c2-a325-00034c6c4fd9",
+    "genieType": "INTERNAL",
+    "status": "ENABLING",
+    "entityId": "cea28075-ad39-4561-970e-a8b42569addc",
+    "tenantId": "395e772d-dce0-4d37-9008-1cdc5b4fdc99",
+    "metadata": {
+        "computeResourceMetadata": [
+            "cea28075-ad39-4561-970e-a8b42569addc"
+        ],
+        "requestedBy": "uday.hegde@tessell.com",
+        "ticketId": "TS-28692",
+        "initialisationMethod": "OPS_PORTAL",
+        "authenticationMethod": "CUSTOMER_APPROVAL",
+        "dateCreated": "2025-10-07T12:50:38.899774371Z",
+        "expiryInMinutes": 120,
+        "dateModified": "2025-10-07T12:50:50.401594385Z"
+    }
+}
+
+
+curl --location 'genie:80/tessell-ops/status?requestId=7bd11b3e-9f0e-42c2-a325-00034c6c4fd9' \
+--header 'tenant-id: 395e772d-dce0-4d37-9008-1cdc5b4fdc99'
+
+Response:
+{
+    "requestId": "7bd11b3e-9f0e-42c2-a325-00034c6c4fd9",
+    "genieType": "INTERNAL",
+    "status": "ENABLED",
+    "dateCreated": "2025-10-07T12:50:38.899774371Z",
+    "expiryInMinutes": 120,
+    "dateModified": "2025-10-07T12:50:50.401594385Z",
+    "entities": [
+        {
+            "computeResourceId": "cea28075-ad39-4561-970e-a8b42569addc",
+            "metadata": {
+                "activeRequests": [
+                    "7bd11b3e-9f0e-42c2-a325-00034c6c4fd9"
+                ],
+                "clientID": "frpc-client-47440557",
+                "name": "vm-for-source-adapter-ihw-0",
+                "statusModifiedAt": "2025-10-07T12:51:03.319649991Z"
+            },
+            "currentStatus": "ENABLED"
+        }
+    ]
+}
+
+
+curl --location 'genie:80/tessell-ops/download/connection-details?requestId=9b572c57-80b4-4504-80d4-0022e917c5b0&computeResourceId=cea28075-ad39-4561-970e-a8b42569addc' \
+--header 'tenant-id: 395e772d-dce0-4d37-9008-1cdc5b4fdc99'
+
