@@ -5,7 +5,7 @@ Complete automation suite for downloading connection packages and establishing S
 ## 🚀 Quick Start
 
 ```bash
-sudo kubefwd svc -n <tenant-tenant-id> -n ops -n nats -n argo
+sudo kubefwd svc -n tenant-<tenant-id> -n ops -n nats -n argo
 ```
 
 ```bash
