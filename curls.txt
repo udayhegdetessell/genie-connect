@@ -6,7 +6,7 @@ curl --location 'genie:80/tessell-ops/request-access' \
         "cea28075-ad39-4561-970e-a8b42569addc"
     ],
     "user": "uday.hegde@tessell.com",
-    "ticketId": "TS-28692"
+    "ticketId": "TS-0001"
 }'
 
 Response:
@@ -20,8 +20,8 @@ Response:
         "computeResourceMetadata": [
             "cea28075-ad39-4561-970e-a8b42569addc"
         ],
-        "requestedBy": "uday.hegde@tessell.com",
-        "ticketId": "TS-28692",
+        "requestedBy": "test.user@tessell.com",
+        "ticketId": "TS-0001",
         "initialisationMethod": "OPS_PORTAL",
         "authenticationMethod": "CUSTOMER_APPROVAL",
         "dateCreated": "2025-10-07T12:50:38.899774371Z",
@@ -37,8 +37,8 @@ curl --location 'genie:80/tessell-ops/enable' \
 --header 'Content-Type: application/json' \
 --data-raw '{
     "requestId": "7bd11b3e-9f0e-42c2-a325-00034c6c4fd9",
-    "user": "uday.hegde@tessell.com",
-    "ticketId": "TS-28692"
+    "user": "test.user@tessell.com",
+    "ticketId": "TS-0001"
 }'
 
 Response:
@@ -52,8 +52,8 @@ Response:
         "computeResourceMetadata": [
             "cea28075-ad39-4561-970e-a8b42569addc"
         ],
-        "requestedBy": "uday.hegde@tessell.com",
-        "ticketId": "TS-28692",
+        "requestedBy": "test.user@tessell.com",
+        "ticketId": "TS-0001",
         "initialisationMethod": "OPS_PORTAL",
         "authenticationMethod": "CUSTOMER_APPROVAL",
         "dateCreated": "2025-10-07T12:50:38.899774371Z",
